@@ -1,0 +1,13 @@
+=== BORROW RECEIPT ===
+ID: 330
+Title: harraypotter
+Borrower: harraypotter
+======================
+
+=== RETURN RECEIPT ===
+ID: 330
+Title: harraypotter
+Late Days: 5
+Fee: 50.0
+======================
+
